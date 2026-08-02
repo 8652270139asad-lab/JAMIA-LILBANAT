@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آن لائن داخلہ فارم - جامعہ تاج الشريعة للبنات</title>
+    <!-- Tailwind CSS Link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts for Arabic & Urdu -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Nastaliq+Urdu:wght@400..700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+<!-- HEADER / NAVIGATION MENU -->
+<nav class="bg-emerald-900 text-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+        <a href="index.html" class="text-xl font-bold flex items-center gap-2" style="font-family: 'Amiri', serif;">
+            <img src="assets/logo.png" alt="Logo" class="h-10 w-auto object-contain" onerror="this.style.display='none'">
+            <span>جامعہ تاج الشريعة للبنات</span>
+        </a>
+        <div class="flex gap-4 text-sm font-medium">
+            <a href="index.html" class="hover:text-amber-300 transition-colors">ہوم</a>
+            <a href="rules.html" class="hover:text-amber-300 transition-colors">جامعہ کے بارے میں</a>
+            <a href="branches.html" class="hover:text-amber-300 transition-colors">شاخیں</a>
+            <a href="admission.html" class="text-amber-300 font-bold border-b-2 border-amber-300">آن لائن داخلہ</a>
+            <a href="success.html" class="hover:text-amber-300 transition-colors">تعاون</a>
+        </div>
+    </div>
+</nav>
+
+    <!-- PAGE HERO BANNER -->
+    <div class="bg-gradient-to-r from-emerald-800 to-emerald-900 text-white py-10 text-center">
+        <h1 class="text-3xl md:text-5xl font-bold mb-3" style="font-family: 'Noto Nastaliq Urdu', serif;">آن لائن داخلہ فارم 2026</h1>
+        <p class="text-emerald-200 text-sm md:text-base max-w-2xl mx-auto px-4">
+            برائے مہربانی تمام معلومات درست اور دھیان سے بھریں تاکہ داخلہ کا طریقہ کار آسانی سے مکمل ہو سکے۔
+        </p>
+    </div>
+
+    <!-- MAIN FORM CONTAINER -->
+    <main class="max-w-3xl mx-auto px-4 py-10">
+
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
+            <!-- Form Header Banner -->
+            <div class="bg-emerald-700 text-white p-6 text-center">
+                <i class="fa-solid fa-file-signature text-4xl mb-2 text-amber-300"></i>
+                <h2 class="text-2xl font-bold" style="font-family: 'Amiri', serif;">درخواست برائے داخلہ</h2>
+                <p class="text-xs text-emerald-100 mt-1">فارم بھرنے کے بعد معلومات براہِ راست واٹس ایپ (WhatsApp) پر ارسال ہو جائیں گی</p>
+            </div>
+
+            <!-- Form Body -->
+            <form id="admissionForm" onsubmit="sendToWhatsApp(event)" class="p-6 md:p-8 space-y-6">
+
+                <!-- 1. Student Name -->
+                <div>
+                    <label class="block text-gray-700 text-sm font-bold mb-2">طالب علم / طالبہ کا نام (Student Name) *</label>
+                    <input type="text" id="studentName" required placeholder="نام لکھیں..." class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 text-sm">
+                </div>
+
+                <!-- 2. Father/Guardian Name -->
+                <div>
+                    <label class="block text-gray-700 text-sm font-bold mb-2">والد / سرپرست کا نام (Father/Guardian Name) *</label>
+                    <input type="text" id="fatherName" required placeholder="والد کا نام لکھیں..." class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 text-sm">
+                </div>
+
+                <!-- 3. Phone / WhatsApp Number -->
+                <div>
+                    <label class="block text-gray-700 text-sm font-bold mb-2">موبائل / واٹس ایپ نمبر (Mobile Number) *</label>
+                    <input type="tel" id="mobileNumber" required placeholder="مثال: 9876543210" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 text-sm text-left" dir="ltr">
+                </div>
+
+                <!-- 4. Select Branch / Idara -->
+                <div>
+                    <label class="block text-gray-700 text-sm font-bold mb-2">شاخ کا انتخاب کریں (Select Branch) *</label>
+                    <select id="branchSelect" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 text-sm bg-white">
+                        <option value="">-- شاخ منتخب کریں --</option>
+                        <option value="جامعہ تاج الشریعہ للبنات (وانگنی ہاسٹل کیمپس)">جامعہ تاج الشریعہ للبنات (وانگنی - اقامتی ہاسٹل کیمپس)</option>
+                        <option value="فیضانِ تاج الشریعہ (گوونڈی شیواجی نگر)">فیضانِ تاج الشریعہ (گوونڈی، شیواجی نگر)</option>
+                        <option value="دار العلوم فیضانِ صدر الافاضل (وانگنی)">دار العلوم فیضانِ صدر الافاضل (وانگنی - ڈے سکول)</option>
+                        <option value="مدرسہ تاج الشریعہ اسلامک سینٹر (نالہ سوپارہ)">مدرسہ تاج الشریعہ اسلامک سینٹر (نالہ سوپارہ)</option>
+                        <option value="دار العلوم کنز الایمان (گوونڈی - عام شعبہ)">دار العلوم کنز الایمان (گوونڈی - عام دینی شعبہ)</option>
+                        <option value="دار العلوم کنز الایمان (گوونڈی - عالمہ و مبلغہ شعبہ)">دار العلوم کنز الایمان (گوونڈی - عالمہ و مبلغہ شعبہ)</option>
+                    </select>
+                </div>
+
+                <!-- 5. Select Course -->
+                <div>
+                    <label class="block text-gray-700 text-sm font-bold mb-2">مطلوبہ کورس (Select Course) *</label>
+                    <select id="courseSelect" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 text-sm bg-white">
+                        <option value="">-- کورس منتخب کریں --</option>
+                        <option value="ناظرہ قرآن کریم و تجوید">ناظرہ قرآن کریم و تجوید</option>
+                        <option value="حفظِ قرآن کریم">حفظِ قرآن کریم</option>
+                        <option value="عالمہ کورس (مفت مع شرعی پردہ)">عالمہ کورس (مفت مع شرعی پردہ)</option>
+                        <option value="مبلغہ کورس">مبلغہ کورس</option>
+                        <option value="ابتدائی دینی تعلیم و تربیتی کلاس">ابتدائی دینی تعلیم و تربیتی کلاس</option>
+                    </select>
+                </div>
+
+                <!-- 6. Address -->
+                <div>
+                    <label class="block text-gray-700 text-sm font-bold mb-2">مکمل پتہ (Full Address) *</label>
+                    <textarea id="address" rows="3" required placeholder="اپنا مکمل پتہ لکھیں..." class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 text-sm"></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="w-full bg-emerald-600 text-white font-bold py-4 px-6 rounded-xl hover:bg-emerald-700 transition-colors flex items-center justify-center gap-2 text-base shadow-lg cursor-pointer">
+                    <i class="fa-brands fa-whatsapp text-2xl text-green-300"></i>
+                    <span>واٹس ایپ پر داخلہ فارم بھیجیں (Send via WhatsApp)</span>
+                </button>
+
+            </form>
+        </div>
+
+    </main>
+
+    <!-- JAVASCRIPT FOR WHATSAPP REDIRECT -->
+    <script>
+        function sendToWhatsApp(event) {
+            event.preventDefault();
+
+            // Form Fields Data
+            const studentName = document.getElementById('studentName').value;
+            const fatherName = document.getElementById('fatherName').value;
+            const mobileNumber = document.getElementById('mobileNumber').value;
+            const branch = document.getElementById('branchSelect').value;
+            const course = document.getElementById('courseSelect').value;
+            const address = document.getElementById('address').value;
+
+            // Hazrat's WhatsApp Number
+            const targetPhone = "919029831953";
+
+            // Formatted Message for WhatsApp
+            const message = `*درخواست برائے آن لائن داخلہ (2026)*%0A%0A` +
+                            `👤 *طالب علم/طالبہ کا نام:* ${studentName}%0A` +
+                            `👨‍👩‍👦 *والد/سرپرست کا نام:* ${fatherName}%0A` +
+                            `📱 *موبائل/واٹس ایپ نمبر:* ${mobileNumber}%0A` +
+                            `🏫 *منتخب کردہ شاخ:* ${branch}%0A` +
+                            `📚 *مطلوبہ کورس:* ${course}%0A` +
+                            `🏠 *پتہ:* ${address}%0A%0A` +
+                            `_براہِ کرم اس درخواست کو قبول فرمائیں اور آیندہ کے طریقہ کار سے آگاہ فرمائیں۔_`;
+
+            // Open WhatsApp
+            const whatsappUrl = `https://wa.me/${targetPhone}?text=${message}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+
+<!-- FLOATING DONATION BUTTON -->
+<div class="fixed bottom-6 left-6 z-50">
+    <a href="success.html" class="flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-emerald-950 font-bold py-3 px-5 rounded-full shadow-2xl transition-transform transform hover:scale-105 border-2 border-white">
+        <i class="fa-solid fa-hand-holding-dollar text-xl"></i>
+        <span class="text-sm font-semibold" style="font-family: 'Amiri', serif;">تعاون کریں (Donate)</span>
+    </a>
+</div>
+
+</body>
+</html>

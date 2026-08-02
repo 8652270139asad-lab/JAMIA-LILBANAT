@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جامعہ کے بارے میں و قواعد - جامعہ تاج الشريعة للبنات</title>
+    <!-- Tailwind CSS Link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts for Arabic & Urdu -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Nastaliq+Urdu:wght@400..700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+   <!-- HEADER / NAVIGATION MENU -->
+<nav class="bg-emerald-900 text-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+        <a href="index.html" class="text-xl font-bold flex items-center gap-2" style="font-family: 'Amiri', serif;">
+            <img src="assets/logo.png" alt="Logo" class="h-10 w-auto object-contain" onerror="this.style.display='none'">
+            <span>جامعہ تاج الشريعة للبنات</span>
+        </a>
+        <div class="flex gap-4 text-sm font-medium">
+            <a href="index.html" class="hover:text-amber-300 transition-colors">ہوم</a>
+            <a href="rules.html" class="hover:text-amber-300 transition-colors">جامعہ کے بارے میں</a>
+            <a href="branches.html" class="hover:text-amber-300 transition-colors">شاخیں</a>
+            <a href="admission.html" class="text-amber-300 font-bold border-b-2 border-amber-300">آن لائن داخلہ</a>
+            <a href="success.html" class="hover:text-amber-300 transition-colors">تعاون</a>
+        </div>
+    </div>
+</nav>
+
+    <!-- PAGE HERO BANNER -->
+    <div class="bg-gradient-to-r from-emerald-800 to-emerald-900 text-white py-12 text-center">
+        <h1 class="text-3xl md:text-5xl font-bold mb-3" style="font-family: 'Noto Nastaliq Urdu', serif;">جامعہ کے بارے میں اور ضوابط</h1>
+        <p class="text-emerald-200 text-sm md:text-base max-w-2xl mx-auto px-4">
+            جامعہ تاج الشریعہ للبنات کا تعارف، ذمہ داران، تعلیمی سہولیات، شرائطِ داخلہ اور قوانین و ضوابط۔
+        </p>
+    </div>
+
+    <!-- MAIN CONTAINER -->
+    <main class="max-w-5xl mx-auto px-4 py-12 space-y-12">
+
+        <!-- 1. ABOUT JAMIA & ADMINISTRATION SECTION -->
+        <div class="bg-white rounded-2xl shadow-lg p-6 md:p-10 border border-gray-100">
+            <div class="flex items-center gap-3 mb-6">
+                <span class="w-3 h-8 bg-emerald-700 rounded-full"></span>
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900" style="font-family: 'Noto Nastaliq Urdu', serif;">تعارف و سرپرستی</h2>
+            </div>
+
+            <!-- Administration Cards (Shifted ABOVE the Paragraph) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                
+                <!-- Card 1: Nazm e Talimat -->
+                <div class="bg-emerald-900 text-white border border-emerald-800 rounded-xl p-5 flex items-center gap-4 shadow-md">
+                    <div class="w-14 h-14 bg-amber-400 text-emerald-950 rounded-full flex items-center justify-center text-2xl shadow-md shrink-0">
+                        <i class="fa-solid fa-book-quran"></i>
+                    </div>
+                    <div>
+                        <span class="bg-amber-400 text-emerald-950 text-[10px] font-bold px-2 py-0.5 rounded-full">ناظمِ تعلیمات</span>
+                        <h3 class="text-sm font-bold text-amber-300 mt-1 leading-snug" style="font-family: 'Amiri', serif;">
+                            <span>حضرت علامہ مولانا مفتی نثار احمد</span><br>
+                            <span>صاحب قبلہ خاں رضوی</span>
+                        </h3>
+                        <p class="text-[11px] text-emerald-200 mt-1">شیخ الحدیث جامعہ تاج الشریعہ للبنات و مدارس کثیرہ</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Principal -->
+                <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-5 flex items-center gap-4 shadow-sm">
+                    <div class="w-14 h-14 bg-emerald-800 text-amber-300 rounded-full flex items-center justify-center text-2xl shadow-md shrink-0">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <div>
+                        <span class="bg-amber-500 text-white text-[10px] font-bold px-2 py-0.5 rounded-full">پرنسپل</span>
+                        <h3 class="text-base font-bold text-emerald-900 mt-1" style="font-family: 'Amiri', serif;">عالمہ فاضلہ سائرہ احمدی رضویہ</h3>
+                        <p class="text-xs text-gray-600 mt-0.5">نگرانِ اعلیٰ و تدریسی شعبہ</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Vice Principal -->
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-5 flex items-center gap-4 shadow-sm">
+                    <div class="w-14 h-14 bg-amber-600 text-white rounded-full flex items-center justify-center text-2xl shadow-md shrink-0">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <div>
+                        <span class="bg-emerald-800 text-white text-[10px] font-bold px-2 py-0.5 rounded-full">نائب پرنسپل</span>
+                        <h3 class="text-base font-bold text-gray-900 mt-1" style="font-family: 'Amiri', serif;">عالمہ فاضلہ قاریہ سعدیہ زہراء</h3>
+                        <p class="text-xs text-gray-600 mt-0.5">نائب نگران و نظم و ضبط</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Paragraph (Shifted BELOW the Cards) -->
+            <p class="text-gray-700 leading-relaxed text-sm md:text-base border-t border-gray-100 pt-6">
+                جامعہ تاج الشریعہ للبنات کا بنیادی مقصد بچیوں کو صحیح العقیدہ السنۃ والجماعۃ کے اصولوں کے مطابق اعلیٰ دینی تعلیم اور اخلاقی تربیت فراہم کرنا ہے۔ طالبات کی تعلیمی و تربیتی دیکھ بھال اور ان کے تحفظ کی تمام ذمہ داریاں تجربہ کار معلمات کی نگرانی میں انجام پاتی ہیں۔
+            </p>
+        </div>
+
+        <!-- 2. SPECIAL FACILITIES WITH IMAGES -->
+        <div>
+            <div class="flex items-center gap-3 mb-6">
+                <span class="w-3 h-8 bg-emerald-700 rounded-full"></span>
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900" style="font-family: 'Noto Nastaliq Urdu', serif;">جامعہ کی خصوصی تعلیمی سہولیات</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Facility 1: Islamic Library -->
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 bg-emerald-900">
+                            <img src="assets/library.jpeg" alt="Islamic Library" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/065f46/ffffff?text=Islamic+Library'">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-white text-xs px-2.5 py-1 rounded-md font-semibold">اسلامک لائبریری</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2" style="font-family: 'Amiri', serif;">اسلامک لائبریری (Islamic Library)</h3>
+                            <p class="text-xs text-gray-600 leading-relaxed">
+                                طالبات کے ذوقِ مطالعہ کو جلا بخشنے کے لیے تفاسیر، احادیث، فقہ اور تاریخِ اسلام کی معتبر اور مستند کتابوں پر مشتمل جدید لائبریری کا قیام عمل میں لایا گیا ہے۔
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Facility 2: Computer Education -->
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 bg-emerald-900">
+                            <img src="assets/computer.jpeg" alt="Computer Class" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/065f46/ffffff?text=Computer+Class'">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-white text-xs px-2.5 py-1 rounded-md font-semibold">کمپیوٹر کلاسز</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2" style="font-family: 'Amiri', serif;">کمپیوٹر کلاسز (Computer Lab)</h3>
+                            <p class="text-xs text-gray-600 leading-relaxed">
+                                طالبات کو موجودہ دور کے فنی اور عصری تقاضوں سے ہم آہنگ کرنے کے لیے بنیادی کمپیوٹر ایجوکیشن، ٹائپنگ اور ضروری سافٹ ویئرز کی تربیت کا باقاعدہ اہتمام ہے۔
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. ADMISSION CONDITIONS -->
+        <div class="bg-white rounded-2xl shadow-lg p-6 md:p-10 border border-gray-100">
+            <div class="flex items-center gap-3 mb-6">
+                <span class="w-3 h-8 bg-red-600 rounded-full"></span>
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900" style="font-family: 'Noto Nastaliq Urdu', serif;">شرائطِ داخلہ</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs md:text-sm text-gray-700">
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>1.</strong> ہر اس طالبہ کا داخلہ ہوگا جو (سنی صحیح العقیدہ) ہو اور ہمارے شرائط کے مطابق ہو۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>2.</strong> شعبہ عالمیت میں داخلے کی امیدوار کو اردو لکھنے، پڑھنے سے خوب واقفیت ہو یا کم از کم اردو میڈیم سے آٹھویں پاس ہو۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>3.</strong> ہر طالبہ کا داخلہ ٹیسٹ میں کامیاب ہونا ضروری ہے۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>4.</strong> اسی امیدوار کا داخلہ منظور ہوگا جو نیک چال چلن اور دینی ذوق رکھتی ہو۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>5.</strong> طالبہ کا صحت مند تندرست ہونا لازمی ہے۔ بیماری کی صورت میں جامعہ کے ذمہ دار کو آگاہ کریں۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>6.</strong> طالبہ پر پنج وقتہ نمازوں کی پابندی ضروری ہے۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>7.</strong> طالبہ شرعی لباس و وضع قطع کے علاوہ جامعہ کی جانب سے مقرر کردہ یونیفارم کا درسی اوقات میں پہننا لازمی ہے۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>8.</strong> طالبہ اپنے ساتھ غیر شرعی اشیاء اور قیمتی سامان وغیرہ نہ لائیں۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>9.</strong> جامعہ کے اندر صرف تعلیم پر خیال رکھیں، دوسری مصروفیات اختیار نہ کریں۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>10.</strong> طالبہ دورانِ تعلیم اساتذہ کے ساتھ ادب واحترام سے پیش آئیں۔ گستاخی کی صورت میں جامعہ سے خارج کیا جا سکتا ہے۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>11.</strong> طالبہ کو ہر اس کام سے بچنا ضروری ہے جس سے جامعہ کے نقصان کا اندیشہ ہو۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600">
+                    <strong>12.</strong> طالبہ اگر اپنی مرضی سے جامعہ سے بغیر اجازت نکل جائے یا خدانخواستہ کسی حادثہ کا شکار ہو جائے تو جامعہ اس کا ذمہ دار نہ ہوگا۔
+                </div>
+                <div class="bg-gray-50 p-3.5 rounded-lg border-r-4 border-emerald-600 md:col-span-2">
+                    <strong>13.</strong> اگر طالبہ جامعہ کے قواعد و ضوابط کی خلاف ورزی کرے تو ایک بار تنبیہ کے بعد مناسب کارروائی کی جائے گی۔ اس کے بعد بھی سدھار نہ ہونے کی صورت میں جامعہ سے خارج کیا جا سکتا ہے۔
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. RULES FOR TEACHERS -->
+        <div class="bg-white rounded-2xl shadow-lg p-6 md:p-10 border border-gray-100">
+            <div class="flex items-center gap-3 mb-6">
+                <span class="w-3 h-8 bg-amber-500 rounded-full"></span>
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900" style="font-family: 'Noto Nastaliq Urdu', serif;">قوانین برائے معلمین و معلمات</h2>
+            </div>
+
+            <ul class="space-y-3 text-xs md:text-sm text-gray-700">
+                <li class="bg-amber-50/60 p-3 rounded-lg border-r-4 border-amber-500"><strong>(1)</strong> جملہ معلمین و معلمات کا مسلکِ اعلیٰ حضرت کا تابعدار ہونا ضروری ہے۔</li>
+                <li class="bg-amber-50/60 p-3 rounded-lg border-r-4 border-amber-500"><strong>(2)</strong> اوقاتِ درس میں درسی مصروفیات کے علاوہ دیگر امور ممنوع ہیں، نیز تعلیم و تعلم میں کسی قسم کی کوتاہی و تساہلی نہ کریں، طالبات کو اپنی اولاد تصور کریں اور ان کے ساتھ وہی برتاؤ کریں جو اپنی اولاد کے ساتھ مناسب جانتے ہیں۔</li>
+                <li class="bg-amber-50/60 p-3 rounded-lg border-r-4 border-amber-500"><strong>(3)</strong> تعلیم میں متعینہ اوقات اور مقررہ نصاب کا پاس و لحاظ رکھنا حد درجہ ضروری ہے۔</li>
+                <li class="bg-amber-50/60 p-3 rounded-lg border-r-4 border-amber-500"><strong>(4)</strong> امورِ دینیہ و قانونِ شرعیہ مثلاً (نمازِ پنجگانہ، اسلامی لباس اور پردہ مطابقِ شرع) کی پابندی لازم ہے، حدودِ شرع سے انحراف یا کسی قسم کی بدعملی یا ادائے فرض و سنن میں کوتاہی کی صورت میں جامعہ آپ کی خدمت سے سبکدوش ہوگا۔</li>
+                <li class="bg-amber-50/60 p-3 rounded-lg border-r-4 border-amber-500"><strong>(5)</strong> ذمہ دارانِ جامعہ کی جانب سے تقسیم شدہ ذمہ داریاں بحسن و خوبی نبھانی ہوں گی، کسی بھی ذمہ داری میں کوتاہی آپ کی سبکدوشی کا سبب بن سکتا ہے۔</li>
+                <li class="bg-amber-50/60 p-3 rounded-lg border-r-4 border-amber-500"><strong>(6)</strong> آپ کا کوئی بھی قانون صدرِ معلمات و ناظمِ تعلیمات کی منظوری کے بغیر نافذ العمل نہیں ہوگا۔</li>
+                <li class="bg-amber-50/60 p-3 rounded-lg border-r-4 border-amber-500"><strong>(7)</strong> جامعہ کی جانب سے متعینہ ایام کے علاوہ 15 دن کی رخصت اتفاقیہ آپ کو حاصل ہے، حسبِ ضرورت آپ یہ رخصت حاصل کر سکتے ہیں۔</li>
+                <li class="bg-amber-50/60 p-3 rounded-lg border-r-4 border-amber-500"><strong>(8)</strong> درس گاہ میں فون استعمال کرنے کی بالکل اجازت نہیں ہوگی۔</li>
+            </ul>
+        </div>
+
+        <!-- ACTION CALL -->
+        <div class="text-center pt-4">
+            <a href="admission.html" class="inline-flex items-center gap-2 bg-emerald-700 text-white font-bold py-3.5 px-8 rounded-xl hover:bg-emerald-800 transition-colors shadow-md text-sm">
+                <span>آن لائن داخلہ فارم بھریں</span>
+                <i class="fa-solid fa-arrow-left"></i>
+            </a>
+        </div>
+
+    </main>
+
+<!-- FLOATING DONATION BUTTON -->
+<div class="fixed bottom-6 left-6 z-50">
+    <a href="success.html" class="flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-emerald-950 font-bold py-3 px-5 rounded-full shadow-2xl transition-transform transform hover:scale-105 border-2 border-white">
+        <i class="fa-solid fa-hand-holding-dollar text-xl"></i>
+        <span class="text-sm font-semibold" style="font-family: 'Amiri', serif;">تعاون کریں (Donate)</span>
+    </a>
+</div>
+
+</body>
+</html>
