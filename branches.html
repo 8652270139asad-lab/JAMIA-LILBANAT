@@ -14,20 +14,25 @@
 </head>
 <body class="bg-gray-50 font-sans text-gray-800">
 
-  <!-- HEADER / NAVIGATION MENU -->
+ <!-- HEADER / NAVIGATION MENU -->
 <nav class="bg-emerald-900 text-white shadow-lg sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
-        <a href="index.html" class="text-xl font-bold flex items-center gap-2" style="font-family: 'Amiri', serif;">
-            <img src="assets/logo.png" alt="Logo" class="h-10 w-auto object-contain" onerror="this.style.display='none'">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center gap-3">
+        
+        <!-- LOGO & NAME -->
+        <a href="index.html" class="text-lg md:text-xl font-bold flex items-center gap-2" style="font-family: 'Amiri', serif;">
+            <img src="assets/logo.png" alt="Logo" class="h-8 md:h-10 w-auto object-contain" onerror="this.style.display='none'">
             <span>جامعہ تاج الشريعة للبنات</span>
         </a>
-        <div class="flex gap-4 text-sm font-medium">
-            <a href="index.html" class="hover:text-amber-300 transition-colors">ہوم</a>
-            <a href="rules.html" class="hover:text-amber-300 transition-colors">جامعہ کے بارے میں</a>
-            <a href="branches.html" class="hover:text-amber-300 transition-colors">شاخیں</a>
-            <a href="admission.html" class="text-amber-300 font-bold border-b-2 border-amber-300">آن لائن داخلہ</a>
-            <a href="success.html" class="hover:text-amber-300 transition-colors">تعاون</a>
+
+        <!-- MENU LINKS (Mobile friendly scrollable bar) -->
+        <div class="flex gap-4 text-xs md:text-sm font-medium overflow-x-auto w-full md:w-auto pb-1 md:pb-0 justify-center">
+            <a href="index.html" class="hover:text-amber-300 transition-colors whitespace-nowrap">ہوم</a>
+            <a href="rules.html" class="hover:text-amber-300 transition-colors whitespace-nowrap">جامعہ کے بارے میں</a>
+            <a href="branches.html" class="hover:text-amber-300 transition-colors whitespace-nowrap">شاخیں</a>
+            <a href="admission.html" class="text-amber-300 font-bold border-b-2 border-amber-300 whitespace-nowrap">آن لائن داخلہ</a>
+            <a href="success.html" class="hover:text-amber-300 transition-colors whitespace-nowrap">تعاون</a>
         </div>
+
     </div>
 </nav>
 
